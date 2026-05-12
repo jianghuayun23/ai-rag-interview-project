@@ -1,0 +1,16 @@
+.env
+.DS_Store
+node_modules
+.next
+__pycache__
+.pytest_cache
+.venv
+backend/.venv
+backend/.venv312
+backend/data/chroma
+backend/data/uploads
+backend/.mypy_cache
+backend/data/chroma/*
+backend/data/uploads/*
+!backend/data/chroma/.gitkeep
+!backend/data/uploads/.gitkeep
